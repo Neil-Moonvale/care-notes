@@ -1,3 +1,15 @@
+# Care Notes 2.0.0 — Family handoff cards
+
+[Try the demo](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=en) · [Card protocol and limitations](HANDOFF_CARDS.md) · [Release](releases/2.0.0.md)
+
+Manual question and reply exchange now works across devices using the clipboard or JSON. Confirmation adds a new attributed account without overwriting the originals. The local ticket is bound to the exact linked source versions. No model call or user account is needed.
+
+189 tests passed, including 15 focused card checks. Worker relay validation, Android asset preparation and portable web packaging passed. A desktop browser exercise covered copying and opening a question, composing a reply, reopening the workspace, importing once, duplicate rejection and correcting a linked source. The walkthrough uses fictional data. Independent family testing, hardware validation and live model evaluation remain open.
+
+Cards are plain text with no author authentication. One code is usable once per workspace state. An earlier backup may restore an earlier unused code. No automatic synchronization or delivery tracking is implemented. The new screens are in English and Simplified Chinese with English fallback.
+
+---
+
 # Care Notes 1.3.1 — Clarification notebook
 
 Implemented: version-linked questions, attributed replies as independent sources,

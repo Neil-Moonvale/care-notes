@@ -1,3 +1,4 @@
+import {validateExchanges} from './exchange.js';
 import {validateClarifications,clarificationText} from './clarification.js';
 import {validateCoverage} from './evidence-coverage.js';
 import {validateCheckpoint} from './handoff-changes.js';
@@ -42,6 +43,7 @@ export function restoreWorkspace(raw) {
   }
   if(saved.handoffCheckpoint!==undefined)ledger.handoffCheckpoint=validateCheckpoint(ledger,saved.handoffCheckpoint);
   if(saved.clarifications!==undefined)ledger.clarifications=validateClarifications(ledger,saved.clarifications);
+  if(saved.exchanges!==undefined)ledger.exchanges=validateExchanges(ledger,saved.exchanges);
   reconstruct(ledger);
   return ledger;
 }

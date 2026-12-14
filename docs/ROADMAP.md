@@ -10,6 +10,14 @@ Care Notes should solve a difficult caregiving problem with the least required s
 
 Wearables, Health Connect, smart-home events, cameras and other integrations are optional later evidence sources. They are not the product and must not become prerequisites.
 
+## 2.0 · Family handoff cards
+
+- [x] Request and return a reply without sharing an entire workspace or requiring an account.
+- [x] Reject a stale or previously accepted reply and keep attribution through backup and restore.
+- [x] Provide a fictional walkthrough and automated tests.
+- [ ] Run the two-phone guide on independent Android devices and browsers. Measure where first-time users stop.
+- [ ] Review messaging compatibility and the four languages currently using English fallback.
+
 ## 1.3.1 shipped web/Android workflow
 
 - [x] Version-linked questions, attributed replies, explicit review and correction-triggered recheck.

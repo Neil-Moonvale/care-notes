@@ -1,27 +1,35 @@
 # Care Notes · 照护手记
 
-Review fragmented caregiving accounts without losing the original words, conflicting accounts or unknowns.
+**Ask a family member what they saw without sharing the entire care history.** Care Notes keeps each person’s original words, revisions and unanswered questions together on one phone.
 
-**New in 1.3.0: Clarification notebook.** Keep questions linked to exact source versions, record attributed replies, and explicitly review them. Any source or observation-coverage change requests another check. Historical/current wording, backup/restore and handoff exports preserve the thread. No API call is required. [Guide](docs/CLARIFICATION_REVIEW.md) · [1.3.1 release](https://github.com/Neil-Moonvale/care-notes/releases/tag/v1.3.1).
+[Try a reply in your browser](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=en) · [中文演示](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh) · [Releases / 下载](https://github.com/Neil-Moonvale/care-notes/releases) · [中文说明](docs/README.zh-CN.md)
 
-The web/source release is 1.3.1, which removes duplicate follow-up suggestions for the same question and source set. The signed Android APK is also **1.3.1**, using the same certificate as 1.2.0 after restoring the original signing backup. The hosting service now redirects the previous hostname to the new one. Browser storage does not migrate across hostnames: restore a previously exported full workspace backup on the new site; older apps do not retain the new question fields.
+## 2.0 · Family handoff cards
 
-**1.2.0: Handoff Change Review.** Local handoff checkpoints compare added, corrected and withdrawn source records with exact before/after wording. [Guide](docs/HANDOFF_CHANGES.md).
+One person hears a door open at 20:55. Another sees Mum in the living room at 21:00. A relative replies, “I opened the door to collect a parcel.” That explains the sound. Whether Mum went out is still unknown.
 
-[Download APK / 安卓下载](https://github.com/Neil-Moonvale/care-notes/releases/tag/v1.3.1) · [Try web example / 网页示例](https://care-notes.lthihuong602.chatgpt.site/?mode=demo) · [中文](docs/README.zh-CN.md) · [User guide / 使用说明](docs/USER_GUIDE.md) · [Model setup](docs/MOBILE_AI.md) · [Android](docs/ANDROID.md) · [Project status](docs/PROJECT_STATE.md) · [Contributing](CONTRIBUTING.md)
+1. **Ask** about one or more accounts. A plain-text card contains your question and a random code. Original records stay on your device.
+2. **Reply** from a browser or the Android app, even with an empty workspace. Copy the message or exchange JSON files. No sign-in or model key is needed.
+3. **Check** the sender and wording. If a linked account changed, compare the versions and ask again. Accepting a reply adds an independent source for human review. A second import of that card is blocked.
+
+Try **Simulate a correction** in the [fictional walkthrough](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=en). The old reply immediately stops being eligible, even if you already previewed it. Cards are unencrypted and do not authenticate senders. Share privately.
+
+[Card guide and data contract](docs/HANDOFF_CARDS.md) · [Release notes](docs/releases/2.0.0.md) · [User guide](docs/USER_GUIDE.md) · [Android](docs/ANDROID.md) · [Model setup](docs/MOBILE_AI.md) · [Project status](docs/PROJECT_STATE.md) · [Contributing](CONTRIBUTING.md)
+
+## How it handles uncertainty
 
 Care Notes is for families whose care recipient cannot reliably keep a diary. Different people remember different pieces; dates can be unclear and an unobserved event is not necessarily an event that did not happen.
 
-**1.1.0: Evidence Coverage Firewall.** Care Notes does not only track evidence. It tracks whether evidence could have existed. A deterministic layer checks observation capabilities, gaps, source clocks and reporting cadence before allowing absence-related wording. Results show attributed accounts first, then an inspectable coverage map, opposing evidence, alternative timelines and targeted questions. The model cannot grant itself observation coverage.
+The [clarification notebook](docs/CLARIFICATION_REVIEW.md) links questions to exact source versions. [Handoff checkpoints](docs/HANDOFF_CHANGES.md) let you compare additions, corrections and withdrawals. The coverage check asks whether an event could have been observed. A deterministic layer checks observation capabilities, gaps, source clocks and reporting cadence before allowing absence-related wording. Results show attributed accounts first, then an inspectable coverage map, opposing evidence, alternative timelines and targeted questions. The model cannot grant itself observation coverage.
 
 [Try the fictional coverage case](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=coverage) · [Architecture and limits](docs/EVIDENCE_COVERAGE_FIREWALL.md)
 
-The new report deliberately uses bounded wording instead of treating unconstrained AI prose as verified. “No medication event was observed” stays unknown. It does not become a missed-dose assertion. A reviewed explicit negation needs stricter, source-bounded observation support. No API key is needed for the authored demo.
+The report limits claims to what the supplied accounts and coverage support. “No medication event was observed” stays unknown. It does not become a missed-dose assertion. A reviewed explicit negation needs stricter, source-bounded observation support. No API key is needed for the authored demo.
 
-Android and web share this evidence layer. New coverage screens are complete in English and Simplified Chinese, with English fallback in the other four interface languages. Existing accounts and source histories remain compatible.
+Android and web share this evidence layer. Handoff cards, clarification and coverage screens have English and Simplified Chinese text, with English fallback for the other four interface languages. Existing accounts and source histories remain compatible.
 Model connections use your own API credit. Automated checks cover transport, consent, output validation, source corrections, restoration and UI controller transitions. Live-provider accuracy and broad real-device compatibility are not certified; review every result before using it for a handoff.
 
-## One workflow
+## Optional AI organization
 
 1. **Accounts / 描述:** write or dictate through your phone keyboard, then save the original description.
 2. **AI organize / AI 整理:** review the saved text and destination, give consent, then press **Start AI organization / 开始 AI 整理**. A connection test is optional. Progress and errors stay on screen.
@@ -33,6 +41,7 @@ The fictional example works without a model or API key. Its annotations are auth
 
 ## What the application does
 
+- Supports manual question and reply exchange across devices without sending a workspace backup.
 - Preserves immutable source versions, attribution, exact quotations and declared cross-source dependencies.
 - Keeps non-observation and uncertainty separate from an asserted absence.
 - Proposes event identity, incompatibility, report lineage and order for human review.

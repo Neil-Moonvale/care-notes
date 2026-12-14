@@ -1,0 +1,68 @@
+const en = {
+  nav:'Cards', title:'Family handoff', intro:'Ask one question. Check the reply against the original accounts before saving it.',
+  home:'Ask a family member', blurb:'Share just your question. Their own words can come back as a separate account.',
+  start:'Open cards', demo:'Try a fictional reply', send:'Ask', receive:'Open a card', waiting:'Awaiting reply', ready:'Ready to ask',
+  used:'Reply saved', stale:'Original changed', withdrawn:'Original withdrawn', revoked:'This card is closed. Copies already shared still exist.',
+  empty:'Save an account first to ask about it. You can open someone else’s card with no records of your own.',
+  add:'Write an account', create:'Ask about a record', question:'What would you like to ask?', placeholder:'Who did you see at the door around 20:55?',
+  choose:'Link the original accounts on this device', omitted:'Only the question and a random code leave this device. Linked accounts stay here.',
+  issue:'Prepare question card', saved:'Your questions', change:'Prepare a new card', replace:'A new card will prevent the previous reply from being added here. Continue?',
+  close:'Close card', closeConfirm:'Stop accepting replies to this card here? This cannot recall copies already shared.',
+  card:'Question card', answer:'Reply card', copy:'Copy with link', file:'Save JSON', raw:'Inspect exact file contents',
+  directions:'Send the copied message or JSON file privately. The recipient opens Cards, pastes the whole message or chooses the file, then sends a reply back the same way.',
+  return:'Send this reply to the person who asked. They must open it in the original workspace.',
+  privacy:'Plain text. Check for private details before sharing. Anyone with the card can reply. Confirm who sent it yourself.',
+  before:'When asked · historical', now:'Current wording', local:'Linked accounts · visible only here', importTitle:'Received a question or reply?', paste:'Paste the full card here', preview:'Preview card',
+  openFile:'Choose JSON file', noSave:'Opening a card does not save it. No account, API key or full backup needed.',
+  by:'Your name or role', words:'What did you see or hear? Include the time if known.', prepare:'Preview my reply', edit:'Edit reply',
+  discard:'Clear card', discardConfirm:'Clear the open card and any unsent reply?', questionFrom:'Someone asks', incoming:'Reply to your question', recipient:'Your reply is only held on screen until you send it yourself.',
+  accept:'Save reply as a new account', confirm:'Check the sender and wording. Saving adds an account at the time of import and leaves it for review.',
+  success:'Reply added for review', inspect:'Open question and accounts', done:'Open another card', back:'Back to questions',
+  fiction:'Fictional walkthrough', correction:'Simulate a correction', restart:'Start over', demoHint:'This reply is ready to review. Try correcting the original first to see the old card stop working.',
+  revised:'I checked the clock. I heard the door at 19:55, not 20:55.', demoNote:'Example only. Changes stay separate from your records.',
+  errors:{
+    invalid_card:'This is not a complete Care Notes card. Paste the original message or use its JSON file. Backups belong in Settings.',
+    unmatched:'No matching open card here. Check the question, original device and workspace. A closed or replaced card cannot be used.',
+    stale:'A linked account changed. Compare the new wording and prepare a fresh question. This reply has not been added.',
+    withdrawn:'A linked account was withdrawn. This card cannot accept a reply. Choose current records for a new question.',
+    used:'This card already has a saved reply. It cannot add another copy.', full:'This workspace has reached 40 sources. Back it up before starting another.',
+    save:'Could not save safely. Check available storage and changes in other tabs. No new card or reply was saved.',
+    draft:'Save or cancel your other edits first.', required:'Write a question and select at least one current account.',
+    duplicate_clarification:'You already saved this question. Open it below to make a card.', limit:'Could not prepare this card. Check your entries and workspace limits.'
+  }
+};
+const zh = {
+  nav:'交接卡', title:'家人交接卡', intro:'一次只问一件事。收到回答后，先和原话对照，再决定是否保存。',
+  home:'有件事，想问问家人？', blurb:'只把问题发给对方，收回的回答单独留存，原来的记录保持不变。',
+  start:'打开交接卡', demo:'试试模拟回信', send:'发出问题', receive:'收到卡片', waiting:'等待回复', ready:'可以提问',
+  used:'已收录回答', stale:'原话已更正', withdrawn:'原话已撤下', revoked:'已在本机关闭卡片。发出去的副本仍然存在。',
+  empty:'先保存一条描述，就能针对它向家人提问。收到别人的卡片，可以直接打开。',
+  add:'去写描述', create:'根据原话提问', question:'想问家人什么？', placeholder:'例如，20:55 开门时，你亲眼看到了谁？',
+  choose:'选择关联的原话，仅在本机保存', omitted:'问题卡只带问题和随机编号。下方勾选的原话不会随卡发出。',
+  issue:'生成问题卡', saved:'我的问题', change:'重新生成卡片', replace:'重新生成后，本机将不再接收旧卡的回复。继续吗？',
+  close:'关闭这张卡', closeConfirm:'关闭后本机将不再接收这张卡的回复。已发出的副本无法撤回。确认关闭吗？',
+  card:'问题卡', answer:'回复卡', copy:'连同入口一起复制', file:'保存为 JSON', raw:'查看完整文件内容',
+  directions:'把复制的消息或文件私下发给家人。对方打开「交接卡」里的「收到卡片」，粘贴整条消息或选择文件，写好回复后发回给你。',
+  return:'将回复卡私下发给提问的人。对方需要在原来提问的设备和工作区打开。',
+  privacy:'卡片是明文，请先检查有没有隐私内容。拿到卡片的人都可以回复，发送者身份需要你自己核实。',
+  before:'发出时的旧原话', now:'当前原话', local:'本机关联的原话', importTitle:'收到了问题或回复？', paste:'在这里粘贴整条卡片消息', preview:'预览卡片',
+  openFile:'选择 JSON 文件', noSave:'打开只会预览。无需注册、模型密钥或完整备份。',
+  by:'你的称呼或身份', words:'你当时看到了什么、听到了什么？知道时间也请写下。', prepare:'预览我的回复', edit:'修改回复',
+  discard:'清除卡片', discardConfirm:'清除当前卡片和未发出的回复吗？', questionFrom:'家人想问你', incoming:'家人回复了你的问题', recipient:'你的回答只留在当前页面，需要你自己发回给对方。',
+  accept:'确认收录为新描述', confirm:'请核实发送者和原话。收录时间按本机导入时间记录，之后仍需人工核对。',
+  success:'已收录，等待你核对', inspect:'打开问题与原话', done:'再收一张卡', back:'返回我的问题',
+  fiction:'虚构交接演示', correction:'模拟更正原话', restart:'重新体验', demoHint:'这是一封模拟回信。你可以直接收录，也可以先更正原话，看看旧卡为什么会失效。',
+  revised:'我又看了时间，听到开门声是 19:55，之前写成了 20:55。', demoNote:'当前为虚构示例，操作与个人记录分开。',
+  errors:{
+    invalid_card:'无法识别这张卡。请粘贴完整原消息或选择原始 JSON 文件。恢复整本备份请去设置。',
+    unmatched:'这里没有对应的有效卡片。请检查问题、设备和工作区。旧卡关闭或换新后无法再收录。',
+    stale:'关联原话已更正，这条回复没有收录。请对照最新描述，重新生成问题卡。',
+    withdrawn:'关联原话已撤下，无法收录。请根据当前描述重新提问。',
+    used:'这张卡已经收录过回答，不会重复添加。', full:'当前工作区已达到 40 条来源上限，请先备份再开始新工作区。',
+    save:'未能安全保存，请检查存储空间或其他页面上的改动。这次没有保存新卡片或回复。',
+    draft:'请先保存或取消其他正在编辑的内容。', required:'请写下问题，并选择至少一条现有描述。',
+    duplicate_clarification:'已保存过这个问题，请从下方「我的问题」中生成卡片。', limit:'无法生成卡片，请检查填写内容及工作区容量。'
+  }
+};
+const nav = {es:'Tarjetas',fr:'Cartes',ja:'引き継ぎ',ko:'인계'};
+export const cardCopy = lang => lang === 'zh' ? zh : {...en, nav:nav[lang] || en.nav};

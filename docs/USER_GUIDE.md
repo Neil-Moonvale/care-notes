@@ -1,6 +1,14 @@
-# Care Notes 1.0 使用说明 / User guide
+# Care Notes 2.0 使用说明 / User guide
 
 [下载 Android APP](https://github.com/Neil-Moonvale/care-notes/releases/tag/v1.3.1) · [打开网页 Demo](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&lang=zh)
+
+## 2.0 新功能 · 家人交接卡
+
+先保存描述，打开「交接卡」关联原话并提问。对方可以用浏览器打开「收到卡片」，粘贴消息，写下回复再发回。核实身份后，在原工作区确认收录，保留原话和回答。卡片是明文，请私下传递。
+
+[试试模拟回信](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh) · [两部手机操作步骤 / Two-phone guide](HANDOFF_CARDS.md)
+
+**Cards** lets you ask about saved accounts without sending the originals. Open the reply in the original workspace and check the sender before saving. Cards are plain text. Use a trusted private channel.
 
 ## 手机上怎么用
 
