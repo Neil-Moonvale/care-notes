@@ -6,6 +6,8 @@ Manual question and reply exchange now works across devices using the clipboard 
 
 190 tests passed, including 15 focused card checks. Worker relay validation, Android asset preparation and portable web packaging passed. A desktop browser exercise covered copying and opening a question, composing a reply, reopening the workspace, importing once, duplicate rejection and correcting a linked source. The walkthrough uses fictional data. Independent family testing, hardware validation and live model evaluation remain open.
 
+The signed [Android 2.0.1 APK](https://github.com/Neil-Moonvale/care-notes/releases/download/v2.0.1/Care-Notes-2.0.1.apk) uses versionCode 20001. Both v2 and v3 signatures verified with the 1.3.1 signing identity. All 52 bundled web assets matched the release source. The [hosted app](https://care-notes.lthihuong602.chatgpt.site) retains the existing origin.
+
 Cards are plain text with no author authentication. One code is usable once per workspace state. An earlier backup may restore an earlier unused code. No automatic synchronization or delivery tracking is implemented. The new screens are in English and Simplified Chinese with English fallback.
 
 ---
