@@ -1,6 +1,6 @@
 # Care Notes 2.0 使用说明 / User guide
 
-[下载 Android APP](https://github.com/Neil-Moonvale/care-notes/releases/tag/v1.3.1) · [打开网页 Demo](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&lang=zh)
+[下载 Android APP](https://github.com/Neil-Moonvale/care-notes/releases/tag/v2.0.1) · [打开网页 Demo](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh)
 
 ## 2.0 新功能 · 家人交接卡
 
@@ -12,8 +12,8 @@
 
 ## 手机上怎么用
 
-1. 在下载页展开 **Assets**，下载 **Care-Notes-1.3.1.apk**。Android 8.0 及以上；请保持 Android System WebView 更新。已有旧版时直接更新，使用同一签名。升级前在设置导出备份，避免卸载丢记录。
-2. 打开后选“体验示例”，再点底部“整理结果”。试着更正日期，看受影响的旧关联撤回。示例为预写的虚构材料，不调用模型，也不收费。
+1. 在下载页展开 **Assets**，下载 **Care-Notes-2.0.1.apk**。Android 8.0 及以上；请保持 Android System WebView 更新。已有旧版时直接更新，使用同一签名。升级前在设置导出备份，避免卸载丢记录。
+2. 打开后点“试试模拟回信”，对照家人原话。点“模拟更正原话”查看旧卡失效的原因。示例是虚构材料，不调用模型。
 3. 切换“我的整理”，在“描述”里随手写下看到或听到的事情。可以使用手机键盘语音输入。点“保存并去 AI 整理”。
 4. 初次使用 AI，在“设置”选择服务商并填写 **API 密钥**，点 **获取模型列表**，再下拉选择文字模型；列表不可用时可以手填模型 ID。自定义服务还需要 HTTPS API 地址及 Chat Completions / Responses 格式。连接测试可选，会使用少量 API 额度；不需要先通过固定照护案例才能开始整理。
 5. 在“AI 整理”核对发送的原文和地址，勾选同意后点 **开始 AI 整理**。等待、失败原因均保留在本页；可以停止等待，没有自动付费重试。
@@ -34,7 +34,7 @@
 
 ## English quick start
 
-Download **Care-Notes-1.3.1.apk** under Assets, or open the web demo. Try the fictional example without an API key. Its analysis is prewritten; correction effects run locally.
+Download **Care-Notes-2.0.1.apk** under Assets, or open the web demo. Try the fictional example without an API key. Its analysis is prewritten; correction effects run locally.
 
 In your own workspace, save accounts, configure a provider in Settings, open **AI organize**, review the destination and text, consent, and press **Start AI organization**. A connection test is optional. Success opens Results; errors stay visible and do not overwrite previous output. Custom endpoints support an explicit compatibility mode if JSON format parameters are rejected. All output still passes schema and evidence checks. No request retries automatically.
 
@@ -77,4 +77,4 @@ The final report now uses audited, attributed wording. Expand a claim to inspect
 
 Open Results → Clarification notebook. Save a suggested or manual question with its source accounts, record a named reply, and review it explicitly. Any source or coverage change requests another review. Export separately or with the handoff. See [the full guide](CLARIFICATION_REVIEW.md).
 
-在“整理结果 → 待核对问题”保存问题与相关原话，记录回答者和原话，再人工核对。资料变化后会重新待查。完整备份保留问题，普通交接导出也包含问题和回答。网页版/源码为 1.3.1；签名安卓包同步为 1.3.1，可用原签名覆盖更新。
+在“整理结果 → 待核对问题”保存问题与相关原话，记录回答者和原话，再人工核对。资料变化后会重新待查。完整备份保留问题，普通交接导出也包含问题和回答。网页版/源码为 2.0.1；签名安卓包同步为 2.0.1，可用原签名覆盖更新。

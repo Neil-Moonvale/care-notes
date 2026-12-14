@@ -2,7 +2,7 @@
 
 **家人只需要回答一个问题，就不用把整本照护记录发给他。** 每个人的说法单独保存，原话改过能找到旧版本。没有弄清的事继续留着，不替家人下结论。
 
-[体验 2.0 模拟回信](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh) · [下载](https://github.com/Neil-Moonvale/care-notes/releases) · [使用说明](USER_GUIDE.md) · [交接卡指南](HANDOFF_CARDS.md)
+[体验 2.0 模拟回信](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh) · [安卓 2.0.1 安装包](https://github.com/Neil-Moonvale/care-notes/releases/download/v2.0.1/Care-Notes-2.0.1.apk) · [完整发布页](https://github.com/Neil-Moonvale/care-notes/releases/tag/v2.0.1) · [使用说明](USER_GUIDE.md) · [交接卡指南](HANDOFF_CARDS.md)
 
 ## 2.0 家人交接卡
 

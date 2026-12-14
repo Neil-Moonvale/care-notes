@@ -2,7 +2,7 @@
 
 **Ask a family member what they saw without sharing the entire care history.** Care Notes keeps each person’s original words, revisions and unanswered questions together on one phone.
 
-[Try a reply in your browser](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=en) · [中文演示](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh) · [Releases / 下载](https://github.com/Neil-Moonvale/care-notes/releases) · [中文说明](docs/README.zh-CN.md)
+[Try a reply in your browser](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=en) · [中文演示](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=zh) · [Android 2.0.1 APK / 安卓下载](https://github.com/Neil-Moonvale/care-notes/releases/download/v2.0.1/Care-Notes-2.0.1.apk) · [Release notes and web ZIP](https://github.com/Neil-Moonvale/care-notes/releases/tag/v2.0.1) · [中文说明](docs/README.zh-CN.md)
 
 ## 2.0 · Family handoff cards
 

@@ -2,6 +2,7 @@
 
 ## 2.0.1 — 2026-12-14
 
+- Publish Android 2.0.1 with the same signing identity as 1.3.1, alongside the portable web app.
 - Correct the old Settings version in all six languages and share one version label with the clarification notebook.
 - Test Android version code and name, offline shell, release notes and package metadata together. Card format and existing records are unchanged.
 
