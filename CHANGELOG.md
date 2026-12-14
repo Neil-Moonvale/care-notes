@@ -1,4 +1,11 @@
-# 1.2.0 — Handoff Change Review
+# Care Notes changelog
+
+## 2.0.0 — 2026-12-14
+
+- Exchange one question and reply as a message or JSON card without a shared workspace or model.
+- Match replies against locally pinned source versions. Block closed, replaced, withdrawn, outdated and already used cards.
+- Keep new replies as separate sources for explicit review. Restore open and used card state from validated backups.
+- Add a fictional correction walkthrough, five-tab navigation, 15 regression tests and a [two-phone guide](docs/HANDOFF_CARDS.md).
 
 ## 1.3.1 — 2026-11-05
 
@@ -13,6 +20,8 @@
 - Local HTTP source creation compatibility and repository scope check.
 - Source/web and original-key signed Android distribution; all platforms are versioned 1.3.1.
 
+
+## 1.2.0 — Handoff Change Review
 
 - Save a reviewed local handoff checkpoint and compare exact source versions later.
 - Show added, corrected and withdrawn accounts, declared-coverage changes and pending organization count.
