@@ -1,5 +1,10 @@
 # Care Notes changelog
 
+## 2.0.1 — 2026-12-14
+
+- Correct the old Settings version in all six languages and share one version label with the clarification notebook.
+- Test Android version code and name, offline shell, release notes and package metadata together. Card format and existing records are unchanged.
+
 ## 2.0.0 — 2026-12-14
 
 - Exchange one question and reply as a message or JSON card without a shared workspace or model.

@@ -14,7 +14,7 @@
 
 可在演示里点「模拟更正原话」观察拦截过程。卡片是明文，无法验证发送者身份。请使用可信渠道，留意剪贴板、聊天记录和文件备份。
 
-[待核对问题](CLARIFICATION_REVIEW.md) · [交接变化核对](HANDOFF_CHANGES.md) · [发布说明](releases/2.0.0.md)
+[待核对问题](CLARIFICATION_REVIEW.md) · [交接变化核对](HANDOFF_CHANGES.md) · [发布说明](releases/2.0.1.md)
 
 ## 关于核对依据
 
