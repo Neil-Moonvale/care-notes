@@ -14,7 +14,7 @@ One person hears a door open at 20:55. Another sees Mum in the living room at 21
 
 Try **Simulate a correction** in the [fictional walkthrough](https://care-notes.lthihuong602.chatgpt.site/?mode=demo&case=exchange&lang=en). The old reply immediately stops being eligible, even if you already previewed it. Cards are unencrypted and do not authenticate senders. Share privately.
 
-[Card guide and data contract](docs/HANDOFF_CARDS.md) · [Release notes](docs/releases/2.0.0.md) · [User guide](docs/USER_GUIDE.md) · [Android](docs/ANDROID.md) · [Model setup](docs/MOBILE_AI.md) · [Project status](docs/PROJECT_STATE.md) · [Contributing](CONTRIBUTING.md)
+[Card guide and data contract](docs/HANDOFF_CARDS.md) · [Release notes](docs/releases/2.0.1.md) · [User guide](docs/USER_GUIDE.md) · [Android](docs/ANDROID.md) · [Model setup](docs/MOBILE_AI.md) · [Project status](docs/PROJECT_STATE.md) · [Contributing](CONTRIBUTING.md)
 
 ## How it handles uncertainty
 
